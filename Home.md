@@ -9,23 +9,10 @@ Goal: Seamless development experience with a scalable, extensible platform
 
 ## Project Structure 
 
-sapien/
-│
-├── backend/          # Node.js backend API
-│   ├── routes/       # API route definitions
-│   ├── controllers/  # Business logic
-│   ├── models/       # Database models
-│   └── utils/        # Utility functions
-│
-├── ui/               # Frontend (TypeScript + Vite)
-│   ├── components/   # Reusable UI components
-│   ├── pages/        # Page-level components
-│   ├── assets/       # Images, fonts, styles
-│   └── utils/        # Frontend utility functions
-│
-├── scripts/          # Dev & deployment scripts
-├── tests/            # Unit and integration tests
-└── README.md         # Project overview
+![Screenshot 2025-10-01 at 02 27 00](https://github.com/user-attachments/assets/17b48fe9-b5bf-45ee-a8ad-93184208abd4)
+
+
+
 
 ## 🤝 Contributing
 We love contributions! Follow these steps:
@@ -33,3 +20,10 @@ We love contributions! Follow these steps:
 - Create a new branch for your feature/fix
 - Make your changes & test thoroughly
 - Submit a Pull Request with a clear description
+
+## 🤝 Contributing
+We love contributions! Follow these steps:
+- Fork the repository
+- Create a new branch for your feature/fix
+- Make your changes & test thoroughly
+- Submit a Pull Request with a clear description![alt](url)
